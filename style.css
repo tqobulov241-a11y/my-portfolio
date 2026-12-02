@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #d43a3a;
+  color: #1e2433;
+  line-height: 1.5;
+}
+
+/* Yuqori menyu */
+.navbar {
+  background: linear-gradient(90deg, #7487e8, #5b5780);
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #e2e6f3;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #171a28;
+}
+
+/* Hero qismi */
+.hero {
+  padding: 56px 24px 48px;
+  background-color: #e28f8f;
+}
+
+.hero-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  align-items: center;
+  gap: 36px;
+}
+
+.hero-text h1 {
+  font-size: 46px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #1a202c;
+  margin-bottom: 18px;
+}
+
+.hero-text p {
+  font-size: 17px;
+  color: #b4d3fe;
+  max-width: 560px;
+  margin-bottom: 26px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: #080837;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #303051;
+}
+
+.btn-secondary {
+  background-color: #2e364b;
+  color: #6088c8;
+  border: 1px solid #cbd5e1;
+}
+
+.btn-secondary:hover {
+  background-color: #829cd8;
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 310px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Kartalar bo'limi */
+.features-section {
+  background-color: #82b0eb;
+  padding: 48px 24px;
+}
+
+.projects-section {
+  background-color: #e19292;
+  padding: 48px 24px 64px;
+}
+
+.section-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a202c;
+  margin-bottom: 32px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.cards-grid.two-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 26px 20px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(149, 178, 243, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projects-section .card {
+  background-color: #f8fafc;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(139, 162, 215, 0.08);
+}
+
+.card-badge {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.badge-purple {
+  background-color: #5e48bf;
+  color: #9273c4;
+}
+
+.badge-green {
+  background-color: #dcfce7;
+  color: #b8dcc5;
+}
+
+.badge-gray {
+  background-color: #5e8ebd;
+  color: #7a9ac6;
+}
+
+.badge-blue {
+  background-color: #3670bb;
+  color: #272f46;
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #345a98;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Mobil va planshet moslashuvchanligi */
+@media (max-width: 960px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .cards-grid,
+  .cards-grid.two-cols {
+    grid-template-columns: 1fr;
+  }
+}
